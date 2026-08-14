@@ -1,0 +1,29 @@
+NabzFootball/
+├── app/
+│   └── src/main/
+│       ├── java/.../
+│       │   ├── MainActivity.kt
+│       │   ├── data/
+│       │   │   ├── api/
+│       │   │   ├── model/
+│       │   │   └── repository/
+│       │   ├── ui/
+│       │   │   ├── home/
+│       │   │   ├── news/
+│       │   │   ├── live/
+│       │   │   ├── matches/
+│       │   │   ├── leagues/
+│       │   │   ├── teams/
+│       │   │   ├── players/
+│       │   │   └── settings/
+│       │   └── navigation/
+│       └── res/
+│           ├── drawable/
+│           ├── mipmap/
+│           └── values/
+├── backend/
+│   └── src/
+│       └── server.js
+├── build.gradle.kts
+├── settings.gradle.kts
+└── gradle.properties
